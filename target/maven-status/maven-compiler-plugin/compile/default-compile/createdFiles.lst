@@ -1,0 +1,12 @@
+dao\ArtistDAO.class
+Controller\LoginServlet.class
+NewServlet.class
+model\Artist.class
+Test_In_Class.class
+com\mycompany\test_with_sql\resources\JakartaEE11Resource.class
+Controller\ArtistServlet.class
+dao\UserDAO.class
+com\mycompany\test_with_sql\JakartaRestConfiguration.class
+Controller\LogoutServlet.class
+db\DBContext.class
+model\User.class
